@@ -1,0 +1,18 @@
+{
+  "client_id": "https://raw.githubusercontent.com/Phaiolli/financas-belvo/main/cliente.json",
+  "client_name": "Finanças da Família",
+  "redirect_uris": [
+    "https://financas.mogo.network/belvo/retorno"
+  ],
+  "grant_types": [
+    "authorization_code",
+    "refresh_token"
+  ],
+  "response_types": [
+    "code"
+  ],
+  "token_endpoint_auth_method": "none",
+  "token_endpoint_auth_methods_supported": [
+    "none"
+  ]
+}
